@@ -3,6 +3,25 @@ namespace myImages {
 
     helpers._registerFactory("image", function(name: string) {
         switch(helpers.stringTrim(name)) {
+            case "image6":
+            case "duck jump":return img`
+. . . . . . . . . . b 5 b . . . 
+. . . . . . . . . b 5 b . . . . 
+. . . . . . b b b b b b . . . . 
+. . . . . b b 5 5 5 5 5 b . . . 
+. . . . b b 5 d 1 f 5 5 d f . . 
+. . . . b 5 5 1 f f 5 d 4 c . . 
+. . . . b 5 5 d f b d d 4 4 . . 
+. b b b d 5 5 5 5 5 4 4 4 4 4 b 
+b d 5 5 b b d 5 5 4 4 4 4 4 b . 
+b b 5 b 5 5 b 5 5 5 5 5 5 b . . 
+c d b 5 5 5 5 d 5 5 5 5 5 5 b . 
+c b 5 5 5 5 5 b 5 5 5 5 5 5 b . 
+. c b 5 5 b b d 5 5 5 5 5 d b . 
+. . c b b d d 5 5 5 5 5 b b . . 
+. . . c c 5 5 5 5 5 5 b b . . . 
+. . . . . c c b b b b b . . . . 
+`;
             case "image5":
             case "duck land":return img`
 . . . . . . . . . b 5 b . . . . 
@@ -325,24 +344,24 @@ bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
 bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbccccbbbbbccccbccccbbbbbbbbbbbb
 bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbccccbbbbbccccbbbbbbbbbbbbbbbbb
 `;
-            case "image6":
-            case "duck jump":return img`
-. . . . . . . . . . b 5 b . . . 
-. . . . . . . . . b 5 b . . . . 
-. . 3 . . . b b b b b b . . . . 
-. . . . . b b 5 5 5 5 5 b . . . 
-. . . . b b 5 d 1 f 5 5 d f . . 
-. . . . b 5 5 1 f f 5 d 4 c . . 
-. . . . b 5 5 d f b d d 4 4 . . 
-. b b b d 5 5 5 5 5 4 4 4 4 4 b 
-b d 5 5 b b d 5 5 4 4 4 4 4 b . 
-b b 5 b 5 5 b 5 5 5 5 5 5 b . . 
-c d b 5 5 5 5 d 5 5 5 5 5 5 b . 
-c b 5 5 5 5 5 b 5 5 5 5 5 5 b . 
-. c b 5 5 b b d 5 5 5 5 5 d b . 
-. . c b b d d 5 5 5 5 5 b b . . 
-. . . c c 5 5 5 5 5 5 b b . . . 
-. . . . . c c b b b b b . . . . 
+            case "image8":
+            case "myImage0":return img`
+4 4 4 4 f f f f f f f f f 4 4 4 
+4 4 4 4 f f f f f f f f f 4 4 4 
+4 4 4 4 f f f f f f f f f 4 4 4 
+4 4 4 4 f f f f f f f f f 4 4 4 
+4 4 4 4 f f f f f f f f f 4 4 4 
+4 4 4 4 f f f f f f f f f 4 4 4 
+4 4 4 4 f f f f f f f f f 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
 `;
         }
         return null;
@@ -350,7 +369,93 @@ c b 5 5 5 5 5 b 5 5 5 5 5 5 b .
 
     helpers._registerFactory("animation", function(name: string) {
         switch(helpers.stringTrim(name)) {
-
+            case "enemy":
+            case "anim1":return [img`
+..................ccfff.............
+.................cddbbf.............
+........fffffffffddbbf..............
+.......fbbbbbbbbbfcbcf..............
+.......fbbc111bffbbccffff...........
+.......fb111111ffbbbbbcccff....ccccc
+........f1cc3311bbcbcbbccccf..cdbbbc
+........fcc131c1bbbcbcbcccccfcddbbc.
+.........f111111bbbcbcbccccccbdbbf..
+.........f1111111bbbbbccccccccbbcf..
+..........f111111bbbbcccccccffbccf..
+...........c1111cbbbcccccbdbc.fbbcf.
+............cc11cbbbfddddddc...fbbf.
+..............cffbdbbfdddcc.....fbbf
+.................fbdbbfcc........fff
+..................fffff.............
+`, img`
+....................ccfff...........
+..........fffffffffcbbbbf...........
+.........fbbbbbbbbbfffbf............
+.........fbb111bffbbbbff............
+.........fb11111ffbbbbbcff..........
+.........f1cccc11bbcbcbcccf.........
+..........fc1c1c1bbbcbcbcccf...ccccc
+............c3331bbbcbcbccccfccddbbc
+...........c333c1bbbbbbbcccccbddbcc.
+...........c331c11bbbbbcccccccbbcc..
+..........cc13c111bbbbccccccffbccf..
+..........c111111cbbfbccccbbc.fccf..
+...........cc1111fbbbfdddddc..fbbcf.
+.............cccfffddbfddcc....fbbf.
+..................fffffcc.......fbbf
+.................................fff
+`, img`
+...........fffffff...ccfff..........
+..........fbbbbbbbffcbbbbf..........
+..........fbb111bbbbbffbf...........
+..........fb11111ffbbbbff...........
+..........f1cccc1ffbbbbbcff.........
+..........ffc1c1c1bbcbcbcccf........
+...........fcc3331bbbcbcbcccf..ccccc
+............c333c1bbbcbcbccccfcddbbc
+............c333c1bbbbbbbcccccddbcc.
+............c333c11bbbbbccccccbbcc..
+...........cc331c11bbbbccccccfbccf..
+...........cc13c11cbbbcccccbbcfccf..
+...........c111111cbbbfdddddc.fbbcf.
+............cc1111fbdbbfdddc...fbbf.
+..............cccfffbdbbfcc.....fbbf
+....................fffff........fff
+`, img`
+....................ccfff...........
+..........fffffffffcbbbbf...........
+.........fbbbbbbbbbfffbf............
+.........fbb111bffbbbbff............
+.........fb11111ffbbbbbcff..........
+.........f1cccc11bbcbcbcccf.........
+..........fc1c1c1bbbcbcbcccf...ccccc
+............c3331bbbcbcbccccfccddbbc
+...........c333c1bbbbbbbcccccbddbcc.
+...........c331c11bbbbbcccccccbbcc..
+..........cc13c111bbbbccccccffbccf..
+..........c111111cbbbcccccbbc.fccf..
+...........cc11111bbbfdddddc..fbbcf.
+.............cccffbbbbfdddc....fbbf.
+..................fbbbbfcc......fbbf
+...................fffff.........fff
+`, img`
+..................ccfff.............
+.................cddbbf.............
+........fffffffffddbbf..............
+.......fbbbbbbbbbfcbcf..............
+.......fbbc111bffbbccffff...........
+.......fb111111ffbbbbbcccff....ccccc
+........f1cc3311bbcbcbbccccf..cdbbbc
+........fcc131c1bbbcbcbcccccfcddbbc.
+.........f111111bbbcbcbccccccbdbbf..
+.........f1111111bbbbbccccccccbbcf..
+..........f111111bbbbcccccccffbccf..
+...........c1111cbbbcccccbdbc.fbbcf.
+............cc11cbbbfddddddc...fbbf.
+..............cffbdbbfdddcc.....fbbf
+.................fbdbbfcc...3....fff
+..................fffff.............
+`];
         }
         return null;
     })
