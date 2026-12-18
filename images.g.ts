@@ -3,6 +3,25 @@ namespace myImages {
 
     helpers._registerFactory("image", function(name: string) {
         switch(helpers.stringTrim(name)) {
+            case "image8":
+            case "myImage0":return img`
+4 4 4 4 f f f f f f f f f 4 4 4 
+4 4 4 4 f f f f f f f f f 4 4 4 
+4 4 4 4 f f f f f f f f f 4 4 4 
+4 4 4 4 f f f f f f f f f 4 4 4 
+4 4 4 4 f f f f f f f f f 4 4 4 
+4 4 4 4 f f f f f f f f f 4 4 4 
+4 4 4 4 f f f f f f f f f 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+4 4 4 4 f f f f f f 4 4 4 4 4 4 
+`;
             case "image6":
             case "duck jump":return img`
 . . . . . . . . . . b 5 b . . . 
@@ -343,25 +362,6 @@ bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
 bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbccccbbbbbcccccccccbbbbbcccbbb
 bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbccccbbbbbccccbccccbbbbbbbbbbbb
 bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbccccbbbbbccccbbbbbbbbbbbbbbbbb
-`;
-            case "image8":
-            case "myImage0":return img`
-4 4 4 4 f f f f f f f f f 4 4 4 
-4 4 4 4 f f f f f f f f f 4 4 4 
-4 4 4 4 f f f f f f f f f 4 4 4 
-4 4 4 4 f f f f f f f f f 4 4 4 
-4 4 4 4 f f f f f f f f f 4 4 4 
-4 4 4 4 f f f f f f f f f 4 4 4 
-4 4 4 4 f f f f f f f f f 4 4 4 
-4 4 4 4 f f f f f f 4 4 4 4 4 4 
-4 4 4 4 f f f f f f 4 4 4 4 4 4 
-4 4 4 4 f f f f f f 4 4 4 4 4 4 
-4 4 4 4 f f f f f f 4 4 4 4 4 4 
-4 4 4 4 f f f f f f 4 4 4 4 4 4 
-4 4 4 4 f f f f f f 4 4 4 4 4 4 
-4 4 4 4 f f f f f f 4 4 4 4 4 4 
-4 4 4 4 f f f f f f 4 4 4 4 4 4 
-4 4 4 4 f f f f f f 4 4 4 4 4 4 
 `;
         }
         return null;
